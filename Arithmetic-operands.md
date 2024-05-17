@@ -14,7 +14,7 @@ set _rf.zf_ to 1, if the result of operation is 0
 
 set _rf.of_ to 1, if the result of the operation resulted in an overflow
 
-set _rf.sf_ to 1, if the sign bit have been changed
+set _rf.sf_ to 1, if the sign bit have been set
 
 ## AND
 
@@ -32,6 +32,6 @@ set _rf.zf_ to 1, if the result of operation is 0
 
 set _rf.of_ to 1, if the result of the operation resulted in an overflow
 
-set _rf.sf_ to 1, if the sign bit have been changed
+set _rf.sf_ to 1, if the sign bit have been set
 
 https://www.cs.virginia.edu/~evans/cs216/guides/x86.html
