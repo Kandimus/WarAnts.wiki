@@ -24,7 +24,7 @@ bsr [address], value
 
 The destination could not be a position register.
 
-#### Flags
+**Flags**
 
 set _rf.zf_ to 1, if the source is null
 
