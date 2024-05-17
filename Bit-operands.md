@@ -2,13 +2,14 @@
 
 Searches the source operand (second operand) for the least significant set bit (1 bit). If a least significant 1 bit is found, its bit index is stored in the destination operand (first operand).
 
-#### Syntax
+```asm
+bsf register, value
+bsf[address], value
+````
 
-**bsf** _destination_, _value_
+The destination and the source could not be a position.
 
-The destination could not be a position register.
-
-#### Flags
+**Flags**
 
 set _rf.zf_ to 1, if the source is null
 
@@ -16,9 +17,10 @@ set _rf.zf_ to 1, if the source is null
 
 Searches the source operand (second operand) for the most significant set bit (1 bit). If a most significant 1 bit is found, its bit index is stored in the destination operand (first operand).
 
-#### Syntax
-
-**bsr** _destination_, _value_
+```asm
+bsr register, value
+bsr [address], value
+```
 
 The destination could not be a position register.
 
