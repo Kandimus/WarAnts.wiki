@@ -4,7 +4,7 @@ Searches the source operand (second operand) for the least significant set bit (
 
 ```asm
 bsf register, value
-bsf[address], value
+bsf [address], value
 ````
 
 The destination and the source could not be a position.
