@@ -33,8 +33,23 @@ Set `rf.zf` to 1, if the source is null
 Selects the bit in a bit string (specified with the first operand, called the bit base) at the bit-position designated by the bit offset (specified by the second operand) and stores the value of the bit in the ZF flag. The bit-position value is taken modulo 16.
 
 ```asm
-bsr register, value
-bsr [address], value
+bt   register, value
+bt   [address], value
+```
+
+The first and the second operators could not be the register or address of position.
+
+**Flags**
+
+Set `rf.zf` as bit value of specified position.
+
+## BTR — Bit Test And Reset
+
+Selects the bit in a bit string (specified with the first operand, called the bit base) at the bit-position designated by the bit offset (specified by the second operand) and stores the value of the bit in the ZF flag, and clears the selected bit in the bit string to 0. The bit-position value is taken modulo 16.
+
+```asm
+btr  register, value
+btr  [address], value
 ```
 
 The first and the second operators could not be the register or address of position.
