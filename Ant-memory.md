@@ -1,5 +1,5 @@
 
-N | Description | Worker | Solder | Queen 
+Address | Description | Worker | Solder | Queen 
 -- | -- | -- | -- | --
 1 | Iteration (lo hi) |   |   |  
 2 | процент сытости  * 10 | + | + | +
@@ -21,7 +21,7 @@ N | Description | Worker | Solder | Queen
 27 | Reserved |   |   |  
 28, 29 | x, y координата еды. Загруженного через LDFD | + | - | +
 30..31 | Reserved |   |   |  
-32, 33, 34?, 35? | Данные для передачи |   |   |  
-36 | IF |   |   |  
+32, 33, 34?, 35? | Data for send others ants |   |   |  
+36 | Interruption Flags |   |   |  
 37..47 | Reserved |   |   |  
 48 … N | Permanent user memory |   |   |  
