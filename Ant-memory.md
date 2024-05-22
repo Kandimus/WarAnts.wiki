@@ -11,11 +11,11 @@ N | Description | Worker | Solder | Queen
 8 | Count of recieved data | + | + | +
 9 | Кол-во рабочих муравьев |   |   | +
 10 | Кол-во солдат |   |   | +
-11 | Interapt reasonIR |   |   |  
+11 | Interruption Reason (IR) |   |   |  
 12, 13, 14 | Последняя команда ID, X, Y. Если ее не изменить, то муравей продолжит исполнять ее |   |   |  
 15 | Reserved |   |   |  
-16, 17, 18?, 19? | Полученные данные |   |   |  
-20, 21, 22 | type + health, x, у ближайшего врага. Загруженного через LDE | +- | + | +
+16, 17, 18?, 19? | Received data loaded using the LDRD operand |   |   |  
+20, 21, 22 | type + health, x, у of nearest enemy loaded using the LDEN operand | +- | + | +
 23 | Reserved |   |   |  
 24, 25, 26 | type + satiety , x, y, ближайшего союзника. Загруженного через LDA | + | +- | +
 27 | Reserved |   |   |  
