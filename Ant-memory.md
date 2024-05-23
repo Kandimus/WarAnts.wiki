@@ -13,12 +13,12 @@ Address | Description | Worker | Solder | Queen
 10 | Кол-во солдат |   |   | +
 11 | Interruption Reason (IR) |   |   |  
 12, 13, 14, 15 | Last command (ID, X, Y and Value). If user not changed it, the ant will continue do it |   |   |  
-16, 17, 18?, 19? | Received data loaded using the LDRD operand |   |   |  
+16, 17, 18, 19? | Received data loaded using the LDRD operand |   |   |  
 20, 21, 22 | type + health, x, у of nearest enemy loaded using the LDEN operand | +- | + | +
 23 | Reserved |   |   |  
 24, 25, 26 | type + satiety , x, y, ближайшего союзника. Загруженного через LDA | + | +- | +
 27 | Reserved |   |   |  
-28, 29 | x, y координата еды. Загруженного через LDFD | + | - | +
+28, 29 | x, y coordinates of food cell loaded using the LDFD operator| + | - | +
 30..31 | Reserved |   |   |  
 32, 33, 34?, 35? | Data for send others ants |   |   |  
 36 | Interruption Flags |   |   |  
