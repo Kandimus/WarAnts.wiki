@@ -1,8 +1,8 @@
 
 Bit | Descrption |
 | -- | -- |
-00 | **Command aborted** - The current command was aborted for any reason. |
-01 | **Command complited** - The current command was successfully completed. |
+00 | **Command aborted** - The current command was aborted for any reason. This bit is always 1. |
+01 | **Command complited** - The current command was successfully completed. This bit is always 1. |
 02 | **Attacked** - The ant was attacked. |
 03 | **Close enemy** - One or more enemy ants are close, within 1/4 of the viewing radius. |
 04 | **Far enemy** - One or more enemy ants are far, within 1/2 of the viewing radius. |
