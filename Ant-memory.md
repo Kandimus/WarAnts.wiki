@@ -19,7 +19,7 @@ Address | Description | Worker | Solder | Queen
 24, 25, 26 | type + satiety , x, y, ближайшего союзника. Загруженного через LDA | + | +- | +
 27 | Reserved |   |   |  
 28, 29 | x, y coordinates of food cell loaded using the LDFD operator| + | - | +
-30..31 | Reserved |   |   |  
+30, 31 | Map size X, Y |   |   |  
 32, 33, 34?, 35? | Data for send others ants |   |   |  
 36 | Interruption Flags |   |   |  
 37..47 | Reserved |   |   |  
