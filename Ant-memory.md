@@ -14,11 +14,11 @@ Address | Description | Worker | Solder | Queen
 11 | Interruption Reason (IR) |   |   |  
 12, 13, 14, 15 | Last command (ID, X, Y and Value). |   |   |  
 16, 17, 18, 19? | Received data loaded using the LDRD operand |   |   |  
-20, 21, 22 | type + health, x, у of nearest enemy loaded using the LDEN operand | +- | + | +
+20, 21, 22 | type + health, x and у coordinates of the visible enemy loaded using the LDEN operand | +- | + | +
 23 | Reserved |   |   |  
-24, 25, 26 | type + satiety , x and y coordinates of visible enemy loaded using the LDEN operator | + | +- | +
+24, 25, 26 | type + satiety , x and y coordinates of the visible ally loaded using the LDAL operator | + | +- | +
 27 | Reserved |   |   |  
-28, 29, 30 | Count, x and y coordinates of food cell loaded using the LDFD operator| + | - | +
+28, 29, 30 | Count, x and y coordinates of the visible food cell loaded using the LDFD operator| + | - | +
 31 | Reserved |   |   |  
 32, 33, 34?, 35? | Data for send others ants |   |   |  
 36 | Interruption Flags |   |   |  
