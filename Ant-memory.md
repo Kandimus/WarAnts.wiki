@@ -4,7 +4,7 @@ Address | Description | Worker | Solder | Queen
 1 | Iteration (lo hi) |   |   |  
 2 | процент сытости  * 10 | + | + | +
 3 | health percentage * 10 | + | + | +
-4 | Count of food in the cargo | + |   |  
+4 | Сargo occupancy percentage * 10 | + |   |  
 5 | кол-во видимых своих муравьев |   |   |  
 6 | кол-во видимых врагов |   |   |  
 7 | кол-во видимых клеток с едой | + |   | +
@@ -23,4 +23,4 @@ Address | Description | Worker | Solder | Queen
 32, 33, 34?, 35? | Data for send others ants |   |   |  
 36 | Interruption Flags |   |   |  
 37..47 | Reserved |   |   |  
-48 … N | Permanent user memory |   |   |  
+48 … N | Permanent ant memory |   |   |  
