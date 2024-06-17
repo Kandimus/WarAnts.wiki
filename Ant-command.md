@@ -2,10 +2,10 @@ The Last ant command is a register 0x0C
 
 Num | Description
 -- | --
-1 | Idle
-2 | Move
-3 | Attack
-4 | Feed from a food cell
-5 | TakeFood
-6 | Eat from cargo
-7 | Cater an another ally ant
+0 | Idle
+1 | Move
+2 | Attack
+3 | Feed from a food cell
+4 | TakeFood
+5 | Eat from cargo
+6 | Cater an another ally ant
