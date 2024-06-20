@@ -2,7 +2,7 @@
 Address | Description | Worker | Solder | Queen 
 -- | -- | -- | -- | --
 1 | Iteration (lo hi) |   |   |  
-2 | процент сытости  * 10 | + | + | +
+2 | Satiety percentage  * 10 | + | + | +
 3 | health percentage * 10 | + | + | +
 4 | Сargo occupancy percentage * 10 | + |   |  
 5 | кол-во видимых своих муравьев |   |   |  
